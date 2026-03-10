@@ -19,7 +19,7 @@ Each possible pair is tested using:
 
 > Pearson correlation (to measure co-movement)
 
-> Augmented Dickey-Fuller (ADF) test (to test for spread stationarity and hence exhibits reversion to the mean)
+> Augmented Dickey-Fuller (ADF) test (to test for spread stationarity and consequently reversion to the mean)
 
 Pairs with **high correlation and stationary spreads** are considered suitable for statistical arbitrage.
 
